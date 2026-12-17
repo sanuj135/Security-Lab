@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Security Lab</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #070b16;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0c1425;
+  border-bottom: 1px solid #1c3150;
+}
+
+.logo {
+  color: #32e6a1;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  background:
+    radial-gradient(circle at center, #12304a, #070b16 70%);
+}
+
+.tag {
+  color: #32e6a1;
+  border: 1px solid #32e6a1;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(35px, 7vw, 65px);
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #32e6a1;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #aab8ca;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 28px;
+  background: #32e6a1;
+  color: #07120e;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.sub {
+  color: #9aabc0;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #101b2e;
+  border: 1px solid #233b59;
+  padding: 28px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.card .symbol {
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #32e6a1;
+}
+
+.card p {
+  color: #aab8ca;
+  line-height: 1.6;
+}
+
+.demo {
+  max-width: 470px;
+  margin: 0 auto;
+  background: #101b2e;
+  padding: 30px;
+  border: 1px solid #29415e;
+  border-radius: 12px;
+}
+
+.demo input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  background: #070b16;
+  border: 1px solid #30445e;
+  color: white;
+  border-radius: 6px;
+}
+
+.demo button {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.notice {
+  color: #ffcf70;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+#result {
+  color: #32e6a1;
+  margin-top: 18px;
+  line-height: 1.6;
+}
+
+footer {
+  padding: 25px;
+  background: #0c1425;
+  text-align: center;
+  color: #8192a8;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 18px;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CYBER LAB</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#learn">Learn</a>
+    <a href="#demo">Demo</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="tag">CYBER SECURITY AWARENESS LAB</div>
+
+  <h1>Explore The <span>Digital World</span></h1>
+
+  <p>
+    Learn about online security, phishing awareness,
+    digital privacy and safe browsing through interactive
+    educational demonstrations.
+  </p>
+
+  <a href="#learn" class="btn">Explore Lab</a>
+</div>
+
+<section id="learn">
+  <h2>Explore Security Topics</h2>
+  <p class="sub">Learn the basics of staying safe online.</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">🛡️</div>
+      <h3>Online Security</h3>
+      <p>Understand account protection and online safety.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎣</div>
+      <h3>Phishing Awareness</h3>
+      <p>Learn how suspicious links and fake messages work.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🔐</div>
+      <h3>Password Safety</h3>
+      <p>Discover safe password habits and account protection.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="demo">
+  <h2>Login Awareness Demo</h2>
+  <p class="sub">A local educational interaction.</p>
+
+  <div class="demo">
+    <h3>Training Form</h3>
+
+    <p class="notice">
+      DEMONSTRATION ONLY — Do not enter real passwords
+      or personal information.
+    </p>
+
+    <form id="trainingForm">
+      <input type="text"
+        placeholder="Enter a fictional username"
+        autocomplete="off">
+
+      <input type="password"
+        placeholder="Use a fictional test password"
+        autocomplete="off">
+
+      <button class="btn" type="submit">
+        Run Demo
+      </button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+</section>
+
+<footer>
+  CYBER LAB | Educational Security Project<br>
+  Training Demonstration Only
+</footer>
+
+<script>
+document.getElementById("trainingForm")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  this.reset();
+
+  document.getElementById("result").textContent =
+    "Demo completed! No information was saved or transmitted.";
+});
+</script>
+
+</body>
+</html>
